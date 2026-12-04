@@ -94,6 +94,13 @@ nav a.active {
     line-height: 1.4;
 }
 
+.game-system-description {
+    font-size: 0.85em;
+    margin-top: 12px;
+    opacity: 0.85;
+    line-height: 1.5;
+}
+
 
 /* =========================================================
    EVENT REGISTRATION BUTTON

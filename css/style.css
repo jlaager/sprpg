@@ -89,6 +89,12 @@ nav a.active {
     line-height: 1.6;
 }
 
+.game-info ul {
+    margin-top: 4px;
+    margin-bottom: 4px;
+    padding-left: 25px;
+}
+
 .game-description {
     padding: 15px;
     line-height: 1.4;

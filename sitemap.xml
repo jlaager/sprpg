@@ -6,11 +6,7 @@
     </url>
 
     <url>
-        <loc>https://sunprairierpg.com/upcoming-event.html</loc>
-    </url>
-
-    <url>
-        <loc>https://sunprairierpg.com/register.html</loc>
+        <loc>https://sunprairierpg.com/about.html</loc>
     </url>
 
     <url>
@@ -18,7 +14,7 @@
     </url>
 
     <url>
-        <loc>https://sunprairierpg.com/about.html</loc>
+        <loc>https://sunprairierpg.com/contact.html</loc>
     </url>
 
     <url>
@@ -27,6 +23,22 @@
 
     <url>
         <loc>https://sunprairierpg.com/past-events/2026-08-25.html</loc>
+    </url>
+
+    <url>
+        <loc>https://sunprairierpg.com/past-events/2026-09-22.html</loc>
+    </url>
+
+    <url>
+        <loc>https://sunprairierpg.com/past-events/2026-10-22.html</loc>
+    </url>
+
+    <url>
+        <loc>https://sunprairierpg.com/register.html</loc>
+    </url>
+
+    <url>
+        <loc>https://sunprairierpg.com/upcoming-event.html</loc>
     </url>
 
 </urlset>
